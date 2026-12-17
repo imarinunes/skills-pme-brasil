@@ -6,7 +6,7 @@ Obrigado por querer ajudar! Este repositório é feito por quem vive o dia a dia
 
 | Contribuição | Esforço | Como |
 |---|---|---|
-| Sugerir uma skill | 5 min | Abra uma [issue de nova skill](../../issues/new?template=nova-skill.md) |
+| Sugerir uma skill | 5 min | Abra uma [issue de nova skill](https://github.com/imarinunes/skills-pme-brasil/issues/new?template=nova-skill.md) |
 | Relatar um problema | 5 min | Abra uma issue contando a entrada, o que o Claude fez e o que esperava |
 | Melhorar uma skill existente | 30 min | Edite o `SKILL.md` e abra um pull request |
 | Criar uma skill nova | 1–3 h | Siga o passo a passo abaixo |
