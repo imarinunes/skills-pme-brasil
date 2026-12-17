@@ -16,14 +16,14 @@ Cada skill é um pacote de instruções que ensina o Claude a executar um proces
 | [`follow-up-comercial-lgpd`](skills/follow-up-comercial-lgpd/SKILL.md) | Monta cadências de follow-up que respeitam a LGPD e as regras do WhatsApp Business | Vendas |
 | [`proposta-comercial`](skills/proposta-comercial/SKILL.md) | Transforma notas de reunião em uma proposta comercial clara e pronta para enviar | Vendas |
 
-Quer outra skill? [Sugira uma](../../issues/new?template=nova-skill.md) ou [contribua](CONTRIBUTING.md).
+Quer outra skill? [Sugira uma](https://github.com/imarinunes/skills-pme-brasil/issues/new?template=nova-skill.md) ou [contribua](CONTRIBUTING.md).
 
 ## Como usar
 
 ### Opção 1: Claude Code (todas as skills de uma vez)
 
 ```bash
-/plugin marketplace add <seu-usuario>/skills-pme-brasil
+/plugin marketplace add imarinunes/skills-pme-brasil
 ```
 
 ```bash
@@ -65,7 +65,7 @@ As skills apoiam decisões, não substituem aconselhamento jurídico, contábil 
 
 **Skills PME Brasil** is an open collection of AI skills for Brazilian small and medium businesses (marketing, sales, customer service). Each skill is a folder with a `SKILL.md` file that teaches Claude a business process adapted to Brazil: WhatsApp-first sales, Pix, LGPD (Brazil's data protection law), local commerce.
 
-- Install all skills in Claude Code: `/plugin marketplace add <your-user>/skills-pme-brasil`
+- Install all skills in Claude Code: `/plugin marketplace add imarinunes/skills-pme-brasil`
 - Or upload a single skill folder (zipped) in Claude.ai under Settings → Capabilities → Skills.
 
 Skills are written in Portuguese because their users are Brazilian. Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
