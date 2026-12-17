@@ -1,0 +1,13 @@
+{
+  "name": "skills-pme-brasil",
+  "owner": {
+    "name": "Skills PME Brasil"
+  },
+  "plugins": [
+    {
+      "name": "skills-pme-brasil",
+      "source": "./",
+      "description": "Skills de IA para PMEs brasileiras: marketing, vendas e atendimento."
+    }
+  ]
+}
